@@ -102,3 +102,21 @@ select{padding:7px 10px;border-radius:8px;border:1px solid var(--line);backgroun
   .brand b{display:none}
 }
 @media print{.topbar,.sidebar{display:none}.main{max-width:none;padding:0}}
+
+/* ---- chọn môn ---- */
+.subj-pick select{width:100%;margin:8px 0;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:14px}
+.subj-card{display:block;transition:transform .15s,box-shadow .15s}
+.subj-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.subj-ic{font-size:32px;line-height:1;margin-bottom:8px}
+
+.lesson-body img{max-width:100%;height:auto;display:block;margin:12px 0;border:1px solid var(--line);border-radius:8px;background:#fff}
+
+.bank-sol-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:28px}
+details.sol{border:1px solid var(--line);border-radius:10px;margin:10px 0;padding:0 14px;background:var(--card,transparent)}
+details.sol>summary{cursor:pointer;font-weight:600;padding:12px 0;font-size:1.05em}
+details.sol[open]>summary{border-bottom:1px solid var(--line);margin-bottom:10px}
+.lesson-body.bank table.scn th{width:150px;text-align:left;vertical-align:top}
+.lesson-body.bank table.scn ol{margin:0;padding-left:20px}
+details.msgs{margin:6px 0 14px}details.msgs summary{cursor:pointer;color:var(--accent,#2563eb)}
+.lesson-body.bank pre{white-space:pre;overflow:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
